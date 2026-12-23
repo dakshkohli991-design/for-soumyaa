@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff2f6" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23ec6f9d' d='M32 56C32 56 8 40.5 8 22.5 8 14.4 14.3 8 22 8c4.6 0 8.6 2.3 10 5.9C33.4 10.3 37.4 8 42 8c7.7 0 14 6.4 14 14.5C56 40.5 32 56 32 56z'/%3E%3C/svg%3E"
+  />
+  <title>For My Beautiful Soumyaa 💗 — A Little Letter</title>
+  <meta
+    name="description"
+    content="A heartfelt little digital love letter and apology made with love for Soumyaa."
+  />
+
+  <!-- Romantic Google Fonts: Cursive display + Editorial serif + Soft modern sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600;700&family=Great+Vibes&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Soft dreamy ambient background washes -->
+  <div class="bg-wash bg-wash-1" aria-hidden="true"></div>
+  <div class="bg-wash bg-wash-2" aria-hidden="true"></div>
+  <div class="bg-wash bg-wash-3" aria-hidden="true"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Ambient floating hearts, stars, sparkles & flower petals canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top floating delicate controls -->
+  <header class="floating-topbar">
+    <!-- Hidden surprise star Easter egg -->
+    <button
+      id="secret-star"
+      class="secret-star"
+      type="button"
+      aria-label="A tiny glowing star"
+      title="✨"
+    >
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M12 1.5l2.2 6.8L21 10.5l-6.8 2.2L12 19.5l-2.2-6.8L3 10.5l6.8-2.2L12 1.5z" />
+      </svg>
+      <span class="secret-halo" aria-hidden="true"></span>
+    </button>
+
+    <!-- Gentle romantic music mute/unmute button -->
+    <button
+      id="music-toggle"
+      class="music-toggle"
+      type="button"
+      aria-pressed="false"
+      aria-label="Toggle gentle background music"
+    >
+      <span class="music-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span id="music-label" class="music-label">Play Music</span>
+    </button>
+  </header>
+
+  <!-- Main story experience -->
+  <main id="story-stage" class="story-stage">
+    <!-- ==================== PAGE 1: A LITTLE SURPRISE ==================== -->
+    <section id="page-1" class="story-page is-active" data-page="1" aria-label="A Little Surprise">
+      <div class="page-inner page-1-inner">
+        <div class="hero-bouquet-wrap">
+          <div class="bouquet-halo" aria-hidden="true"></div>
+          <img
+            src="assets/flower-bouquet.webp"
+            alt="Soft watercolor bouquet of blush pink roses and pastel lavender sprigs"
+            class="watercolor-img hero-bouquet"
+          />
+          <span class="float-charm charm-1" aria-hidden="true">✦</span>
+          <span class="float-charm charm-2" aria-hidden="true">♡</span>
+          <span class="float-charm charm-3" aria-hidden="true">✧</span>
+        </div>
+
+        <p class="eyebrow-script">for my favorite person</p>
+        <h1 class="hero-title">Heyyy my beautiful Soumyaa <span class="emoji-soft">🥺</span></h1>
+        <p class="hero-subtitle">I made something for you, babyy. Will you open it?</p>
+
+        <div class="cta-wrap">
+          <button id="open-surprise-btn" class="btn-romantic btn-primary-glow" type="button">
+            <span class="btn-text">Open your surprise 💗</span>
+            <span class="btn-shimmer" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <p class="sound-whisper">best experienced with soft sound on ♫</p>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: MY APOLOGY ==================== -->
+    <section id="page-2" class="story-page" data-page="2" aria-label="My Apology">
+      <div class="page-inner">
+        <article class="love-letter-card">
+          <div class="washi-tape" aria-hidden="true"></div>
+          <div class="letter-flourish-top" aria-hidden="true">
+            <span></span><span class="tiny-heart">♥</span><span></span>
+          </div>
+
+          <header class="letter-header">
+            <span class="letter-kicker">A note from my heart</span>
+            <h2 class="section-title-script">My Apology</h2>
+          </header>
+
+          <div class="letter-body-wrap">
+            <div id="typewriter-text" class="typewriter-text" aria-live="polite"></div>
+            <span id="typewriter-cursor" class="typewriter-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <div id="letter-signoff" class="letter-signoff">
+            <span class="signoff-line">always yours,</span>
+            <span class="signoff-name">your babyy 🤍</span>
+          </div>
+
+          <div class="letter-controls">
+            <button id="skip-type-btn" class="btn-text-soft" type="button">Read all now</button>
+            <button id="replay-type-btn" class="btn-text-soft is-hidden" type="button">Replay letter ↺</button>
+          </div>
+        </article>
+
+        <div class="page-nav-action">
+          <button id="to-page-3-btn" class="btn-romantic" type="button">
+            <span class="btn-text">Keep reading, my love 🌷</span>
+            <span class="btn-shimmer" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: REASONS WHY YOU'RE SPECIAL ==================== -->
+    <section id="page-3" class="story-page" data-page="3" aria-label="Reasons Why You're Special">
+      <div class="page-inner page-3-inner">
+        <header class="section-header">
+          <p class="eyebrow-script">little things I adore</p>
+          <h2 class="section-title">Reasons Why You're Special</h2>
+          <p class="section-subtitle">Tap each little card to reveal a secret note, babyy</p>
+          <p id="cards-progress" class="cards-progress">0 of 5 notes opened 💗</p>
+        </header>
+
+        <div class="reasons-grid" id="reasons-grid">
+          <button class="reason-card" type="button" data-index="0" aria-expanded="false">
+            <span class="reason-card-inner">
+              <span class="reason-face reason-front">
+                <span class="reason-num">01</span>
+                <span class="reason-icon" aria-hidden="true">🌸</span>
+                <span class="reason-front-title">Your beautiful smile.</span>
+                <span class="reason-tap-hint">tap to open</span>
+              </span>
+              <span class="reason-face reason-back">
+                <span class="reason-back-label">Your beautiful smile</span>
+                <span class="reason-back-text">The kind that literally makes my whole day lighter in one second. I could look at it forever and never get tired.</span>
+                <span class="reason-back-heart" aria-hidden="true">💗</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="reason-card" type="button" data-index="1" aria-expanded="false">
+            <span class="reason-card-inner">
+              <span class="reason-face reason-front">
+                <span class="reason-num">02</span>
+                <span class="reason-icon" aria-hidden="true">✨</span>
+                <span class="reason-front-title">The way you make my ordinary days special.</span>
+                <span class="reason-tap-hint">tap to open</span>
+              </span>
+              <span class="reason-face reason-back">
+                <span class="reason-back-label">My favorite magic</span>
+                <span class="reason-back-text">Even the quietest, most boring days turn into my favorite memories the moment I talk to you.</span>
+                <span class="reason-back-heart" aria-hidden="true">💜</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="reason-card" type="button" data-index="2" aria-expanded="false">
+            <span class="reason-card-inner">
+              <span class="reason-face reason-front">
+                <span class="reason-num">03</span>
+                <span class="reason-icon" aria-hidden="true">🥺</span>
+                <span class="reason-front-title">Your adorable little expressions.</span>
+                <span class="reason-tap-hint">tap to open</span>
+              </span>
+              <span class="reason-face reason-back">
+                <span class="reason-back-label">So endlessly cute</span>
+                <span class="reason-back-text">Every tiny pout, giggle, and sleepy look of yours is honestly the cutest thing in the entire universe to me.</span>
+                <span class="reason-back-heart" aria-hidden="true">🌷</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="reason-card" type="button" data-index="3" aria-expanded="false">
+            <span class="reason-card-inner">
+              <span class="reason-face reason-front">
+                <span class="reason-num">04</span>
+                <span class="reason-icon" aria-hidden="true">🤍</span>
+                <span class="reason-front-title">The happiness you bring into my life.</span>
+                <span class="reason-tap-hint">tap to open</span>
+              </span>
+              <span class="reason-face reason-back">
+                <span class="reason-back-label">My sweetest blessing</span>
+                <span class="reason-back-text">You bring so much warmth, softness, and calm into my world. Having you in my life feels like home.</span>
+                <span class="reason-back-heart" aria-hidden="true">✨</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="reason-card reason-card-wide" type="button" data-index="4" aria-expanded="false">
+            <span class="reason-card-inner">
+              <span class="reason-face reason-front">
+                <span class="reason-num">05</span>
+                <span class="reason-icon" aria-hidden="true">💗</span>
+                <span class="reason-front-title">Simply because you're YOU.</span>
+                <span class="reason-tap-hint">tap to open</span>
+              </span>
+              <span class="reason-face reason-back">
+                <span class="reason-back-label">All of you, always</span>
+                <span class="reason-back-text">Every soft part, every silly moment, every feeling — I love all of you, Soumyaa, just the way you are.</span>
+                <span class="reason-back-heart" aria-hidden="true">🥹</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Editable "Days of being grateful for you" keepsake counter -->
+        <aside class="grateful-counter-card" aria-label="Days of being grateful for you">
+          <div class="counter-top">
+            <span class="counter-label">Days of being grateful for you</span>
+            <button id="edit-date-btn" class="counter-edit-btn" type="button" aria-label="Edit start date">
+              ✎ edit date
+            </button>
+          </div>
+          <div class="counter-value-row">
+            <span id="days-count" class="days-count">0</span>
+            <span class="days-unit">days (and counting forever)</span>
+          </div>
+          <p id="since-date-label" class="since-date-label">since January 1, 2025</p>
+
+          <div id="date-editor" class="date-editor is-hidden">
+            <label for="start-date-input" class="date-editor-label">Our special starting date:</label>
+            <div class="date-editor-row">
+              <input id="start-date-input" type="date" class="date-input" />
+              <button id="save-date-btn" class="btn-mini-save" type="button">Save 💗</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="page-nav-action">
+          <button id="to-page-4-btn" class="btn-romantic" type="button">
+            <span class="btn-text">Open my promise 💌</span>
+            <span class="btn-shimmer" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: A LITTLE PROMISE ==================== -->
+    <section id="page-4" class="story-page" data-page="4" aria-label="A Little Promise">
+      <div class="page-inner page-4-inner">
+        <header class="section-header">
+          <p class="eyebrow-script">from me to you</p>
+          <h2 class="section-title">A Little Promise</h2>
+          <p id="envelope-hint" class="section-subtitle">Tap the wax heart seal to open your envelope</p>
+        </header>
+
+        <div class="envelope-stage">
+          <button
+            id="promise-envelope"
+            class="envelope-container"
+            type="button"
+            aria-expanded="false"
+            aria-label="Open promise envelope"
+          >
+            <span class="envelope-shadow" aria-hidden="true"></span>
+
+            <!-- Envelope back -->
+            <span class="envelope-back" aria-hidden="true"></span>
+
+            <!-- Sliding letter inside -->
+            <span class="envelope-letter">
+              <span class="env-letter-deco" aria-hidden="true">✿ ─── ♡ ─── ✿</span>
+              <span class="env-letter-text">
+                I promise to listen more, understand better, communicate honestly and never take your feelings for granted.
+              </span>
+              <span class="env-letter-text env-letter-text-second">
+                I don't promise to be perfect, babyy, but I promise to keep trying.
+              </span>
+              <span class="env-letter-sign">forever trying for you 🤍</span>
+            </span>
+
+            <!-- Envelope pocket folds -->
+            <span class="envelope-left" aria-hidden="true"></span>
+            <span class="envelope-right" aria-hidden="true"></span>
+            <span class="envelope-bottom" aria-hidden="true"></span>
+
+            <!-- Top triangular flap -->
+            <span class="envelope-flap" aria-hidden="true"></span>
+
+            <!-- Glossy wax heart seal -->
+            <span class="wax-seal" aria-hidden="true">
+              <span class="wax-seal-heart">♥</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Accessible expanded promise view for small screens so text is never clipped -->
+        <div id="promise-fallback-note" class="promise-read-card" aria-live="polite">
+          <p>
+            "I promise to listen more, understand better, communicate honestly and never take your feelings for granted.
+          </p>
+          <p>
+            I don't promise to be perfect, babyy, but I promise to keep trying."
+          </p>
+          <span class="promise-sign-small">— with all my love, Soumyaa's babyy 🤍</span>
+        </div>
+
+        <div class="page-nav-action">
+          <button id="to-page-5-btn" class="btn-romantic" type="button">
+            <span class="btn-text">One little question… 🧸</span>
+            <span class="btn-shimmer" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: ONE LITTLE QUESTION ==================== -->
+    <section id="page-5" class="story-page" data-page="5" aria-label="One Little Question">
+      <div class="page-inner page-5-inner">
+        <div class="teddy-stage">
+          <div class="teddy-halo" aria-hidden="true"></div>
+          <img
+            src="assets/teddy-heart.webp"
+            alt="Cute watercolor teddy bear hugging a soft pink heart"
+            class="watercolor-img teddy-img"
+          />
+          <span class="teddy-heart-orb orb-1" aria-hidden="true">💗</span>
+          <span class="teddy-heart-orb orb-2" aria-hidden="true">💜</span>
+          <span class="teddy-heart-orb orb-3" aria-hidden="true">🌸</span>
+        </div>
+
+        <p class="eyebrow-script">one last thing</p>
+        <h2 class="final-question">
+          Can your babyy get one more chance to make you smile? <span class="emoji-soft">🥺</span>
+        </h2>
+
+        <!-- Playful reaction whisper when dodging button escapes -->
+        <p id="dodge-whisper" class="dodge-whisper" aria-live="polite"></p>
+
+        <div id="choice-buttons" class="choice-buttons">
+          <button id="btn-yes" class="btn-romantic btn-yes" type="button">
+            <span class="btn-text">Of course, babyyy 💗</span>
+            <span class="btn-shimmer" aria-hidden="true"></span>
+          </button>
+
+          <button id="btn-time" class="btn-soft-secondary btn-dodge" type="button">
+            I need a little time 🥺
+          </button>
+        </div>
+
+        <!-- Sweet respectful response card (when she genuinely clicks "I need a little time") -->
+        <div id="time-response-card" class="response-card is-hidden" aria-live="polite">
+          <p class="response-heart" aria-hidden="true">🤍</p>
+          <p class="response-title">Take all the time you need, my love. I'll respect your feelings. ❤️</p>
+          <p class="response-sub">
+            No rush, no pressure at all, babyy. Whenever your heart feels ready, I'm right here waiting with open arms and a warm hug.
+          </p>
+          <div class="response-actions">
+            <button id="time-to-yes-btn" class="btn-romantic" type="button">
+              <span class="btn-text">Okay, give me a hug 💗</span>
+              <span class="btn-shimmer" aria-hidden="true"></span>
+            </button>
+            <button id="replay-from-time-btn" class="btn-text-soft" type="button">
+              Read the letter again
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle footer love note & secret star clue -->
+    <footer class="tiny-footer">
+      <span>made with endless love for Soumyaa</span>
+      <span class="footer-dot" aria-hidden="true">·</span>
+      <span class="footer-hint">psst… spot the tiny glowing star ✨</span>
+    </footer>
+  </main>
+
+  <!-- Subtle bottom chapter navigation dots (appears after Page 1 opens) -->
+  <nav id="page-dots" class="page-dots is-hidden" aria-label="Letter chapters">
+    <button class="page-dot is-active" type="button" data-go="1" aria-label="Page 1: A Little Surprise">
+      <span class="dot-pip"></span><span class="dot-label">Surprise</span>
+    </button>
+    <button class="page-dot" type="button" data-go="2" aria-label="Page 2: My Apology">
+      <span class="dot-pip"></span><span class="dot-label">Apology</span>
+    </button>
+    <button class="page-dot" type="button" data-go="3" aria-label="Page 3: Reasons You're Special">
+      <span class="dot-pip"></span><span class="dot-label">Reasons</span>
+    </button>
+    <button class="page-dot" type="button" data-go="4" aria-label="Page 4: A Little Promise">
+      <span class="dot-pip"></span><span class="dot-label">Promise</span>
+    </button>
+    <button class="page-dot" type="button" data-go="5" aria-label="Page 5: One Little Question">
+      <span class="dot-pip"></span><span class="dot-label">Question</span>
+    </button>
+  </nav>
+
+  <!-- ==================== CELEBRATION OVERLAY ==================== -->
+  <div id="celebration-overlay" class="celebration-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="celebration-title">
+    <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+    <div class="celebration-card">
+      <div class="celebration-bouquet-wrap">
+        <img
+          src="assets/flower-bouquet.webp"
+          alt="Watercolor bouquet of blush roses and lavender"
+          class="watercolor-img celebration-bouquet"
+        />
+      </div>
+      <p class="eyebrow-script">my whole heart is dancing</p>
+      <h2 id="celebration-title" class="celebration-title">
+        YAYYYYY! I LOVE YOU SO MUCH, SOUMYAAA!! <span class="emoji-soft">🥹</span>
+      </h2>
+      <p class="celebration-sub">
+        Thank you for giving your babyy another chance. I promise to listen, hold you gently, and keep making you smile brighter every single day. 💗
+      </p>
+      <div class="celebration-actions">
+        <button id="more-confetti-btn" class="btn-romantic" type="button">
+          <span class="btn-text">Throw more hearts! 🌸</span>
+          <span class="btn-shimmer" aria-hidden="true"></span>
+        </button>
+        <button id="replay-all-btn" class="btn-soft-secondary" type="button">
+          Replay our letter 💌
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HIDDEN SECRET NOTE MODAL ==================== -->
+  <div id="secret-modal" class="secret-modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="secret-modal-title">
+    <div class="secret-modal-backdrop" id="secret-backdrop"></div>
+    <div class="secret-modal-card">
+      <button id="secret-close-btn" class="secret-close-btn" type="button" aria-label="Close secret note">×</button>
+      <p class="secret-sparkle" aria-hidden="true">✨ 🤍 ✨</p>
+      <h3 id="secret-modal-title" class="secret-modal-title">Psst… you found my secret note!</h3>
+      <p class="secret-modal-text">
+        Out of all the millions of people in this whole wide world, I'd still find my way to you and choose you every single time.
+      </p>
+      <p class="secret-modal-text">
+        You're my favorite notification, my safest hug, and the prettiest part of my every day.
+      </p>
+      <p class="secret-modal-sign">— Forever and always yours, Soumyaa's babyy 💗</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
